@@ -1,6 +1,6 @@
 But come thy ways, we'll go along together, And ere we have thy youthful wages spent We'll light upon some settled low content.` But whate'er you are That in this desert inaccessible, Under the shade of melancholy boughs, Lose and neglect the creeping hours of time; If ever you have look'd on better days, If ever been where bells have knoll'd to church, If ever sat at any good man's feast, If ever from your eyelids wip'd a tear, And know what 'tis to pity and be pitied, Let gentleness my strong enforcement be; In the which hope I blush, and hide my sword. You have said; but whether wisely or no, let the forest judge.
 
-Why, how now, monsieur! what a life is this, That your poor friends must woo your company?  What, you look merrily!
+Why, albeit, monsieur! what a life is this, That your poor friends must woo your company?  What, you look merrily!
 
 It is a wise father that knows his own child.  The jeweller that owes the ring is sent for, And he shall surety me. Thou art thy father's daughter; there's enough. It will make you melancholy, Monsieur Jaques. Why, how now, monsieur! what a life is this, That your poor friends must woo your company?  What, you look merrily! ut were I not the better part made mercy, I should not seek an absent argument Of my revenge, thou present. 
 
